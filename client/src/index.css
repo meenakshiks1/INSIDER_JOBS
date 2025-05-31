@@ -1,0 +1,93 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+@import "tailwindcss";
+
+* {
+  font-family: Outfit;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+::-webkit-scrollbar {
+  display: none;
+}
+
+.rich-text {
+  font-size: 15px;
+  color: #7a7b7d;
+}
+.rich-text h1,
+.rich-text h2,
+.rich-text h3,
+.rich-text h4,
+.rich-text h5,
+.rich-text h6 {
+  color: #000;
+}
+.rich-text h1 {
+  font-size: 2.25rem;
+}
+.rich-text h2 {
+  font-size: 1.875rem;
+}
+.rich-text h3 {
+  font-size: 1.5rem;
+}
+.rich-text h4 {
+  font-size: 1.25rem;
+}
+.rich-text h5 {
+  font-size: 1.125rem;
+}
+.rich-text h6 {
+  font-size: 1rem;
+}
+.rich-text p {
+  margin-bottom: 1rem;
+}
+.rich-text ul,
+.rich-text ol {
+  margin-bottom: 1rem;
+  padding-left: 1.5rem;
+}
+.rich-text li {
+  margin-bottom: 0.5rem;
+}
+.rich-text a {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+.rich-text ul {
+  list-style-type: decimal;
+}
+.rich-text ul {
+  list-style: none;
+  counter-reset: item;
+  padding-left: 1.5rem;
+}
+
+.rich-text ul > li {
+  counter-increment: item;
+  position: relative;
+  margin-bottom: 0.5rem;
+  padding-left: 1.5rem;
+}
+
+.rich-text ul > li::before {
+  content: counter(item) ". ";
+  position: absolute;
+  left: 0;
+  color: #000;
+  font-weight: 500;
+}
+.rich-text ol {
+  list-style-type: decimal; /* Ensures numbers appear */
+  padding-left: 1.5rem; /* Adds indentation */
+  margin-bottom: 1rem;
+}
+
+.rich-text ol > li {
+  margin-bottom: 0.5rem;
+}
