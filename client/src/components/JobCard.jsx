@@ -8,7 +8,7 @@ const JobCard = ({ job }) => {
   return (
     <div className="border p-6 shadow rounded">
       <div className="flex items-start justify-between">
-        <img className="h-8" src={assets.company_icon} alt="Company" />
+        <img className="h-8" src={job.companyId.image} alt="Company" />
         {/* Optional: Save button or other controls */}
       </div>
       <h4 className="font-medium text-xl mt-4">{job.title}</h4>
